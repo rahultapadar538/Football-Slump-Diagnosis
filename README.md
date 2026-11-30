@@ -15,3 +15,5 @@ Using **StatsBomb Open Data**, this script compares Griezmann's central shadow-s
 ```bash
 pip install -r requirements.txt
 python slump_analysis.py
+```
+![Griezmann Spatial Shift](griezmann_spatial_shift.png)
